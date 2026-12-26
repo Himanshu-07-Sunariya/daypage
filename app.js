@@ -449,7 +449,7 @@ function login(problem) {
     <h1>Tick your habits. Log your hours. Beat your friends.</h1>
     <p>Each night, write one page about your day and upload it. See who had the better day.</p>
     <div>${READY ? html`<button class="btn main" data-act="google">Sign in with Google</button>` : html`<p>Setup is not finished. Add your Supabase values to config.js.</p>`}
-    ${problem && html`<p style="color:var(--bad);margin-top:10px">${problem}</p>`}</div></div>
+    ${problem && html`<p style="color:var(--bad);margin-top:10px">${problem}</p>`}<p style="margin-top:14px;font-size:15px"><a class="link" href="./privacy.html">Privacy policy</a></p></div></div>
     <div class="right" aria-hidden="true"><div><span>Woke up at 5</span><span>✓</span></div><div><span>Physics: Laws of Motion, 40 Q</span><span>✓</span></div><div><span>Biology revision</span><span>✓</span></div><div><span>No social media</span><span>✗</span></div><div class="sum"><span>Studied</span><span>7h 20m</span></div><div><span>Tomorrow: finish the DPP first.</span></div></div></div>`);
 }
 async function start() {
